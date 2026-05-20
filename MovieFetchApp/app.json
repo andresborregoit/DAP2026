@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "MovieFetchApp",
+    "slug": "MovieFetchApp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": ["ios", "android"]
+  }
+}
